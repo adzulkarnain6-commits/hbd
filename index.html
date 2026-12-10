@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Adee! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Background Ambient Glow -->
+    <div class="ambient-bg">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <!-- Layar Pembuka (Surprise Gate) -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="gift-card">
+            <div class="gift-icon">🎁</div>
+            <p class="subtitle">Ada sesuatu yang spesial buat kamu...</p>
+            <h1>Hai, Adee!</h1>
+            <p class="desc">Pastikan volume HP/laptop kamu sudah nyala ya sebelum membuka ini.</p>
+            <button id="open-btn" class="btn-primary">
+                <span>Buka Kejutan</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Konten Utama -->
+    <main id="main-content" class="main-content hidden">
+        <header class="hero-header">
+            <span class="badge">✨ Special Edition ✨</span>
+            <h1>Happy Birthday, <span class="highlight">Adee!</span></h1>
+            <p class="tagline">Sebuah rangkuman momen dan doa terbaik untukmu hari ini.</p>
+        </header>
+
+        <!-- Video Player Section -->
+        <section class="video-section">
+            <div class="video-wrapper">
+                <video id="pmv-video" controls playsinline preload="metadata">
+                    <source src="pmv.mp4" type="video/mp4">
+                    Browser kamu tidak mendukung pemutar video HTML5.
+                </video>
+            </div>
+            <div class="video-controls-extra">
+                <button id="replay-confetti" class="btn-secondary">🎉 Rayakan Lagi</button>
+            </div>
+        </section>
+
+        <!-- Kartu Ucapan -->
+        <section class="message-section">
+            <div class="message-card">
+                <h2>Untuk Adee,</h2>
+                <p>
+                    Selamat ulang tahun! Terima kasih sudah menjadi sosok yang luar biasa dan selalu membawa warna di setiap hari. 
+                </p>
+                <p>
+                    Semoga di usia yang baru ini, semua hal baik selalu berpihak padamu, langkahmu dimudahkan, dan setiap mimpi yang sedang kamu perjuangkan satu per satu terwujud. Nikmati video kecil yang sudah dibuat khusus buat kamu ini ya!
+                </p>
+                <div class="signature">
+                    <span>Dengan hangat,</span>
+                    <strong>Dari seseorang yang selalu mendukungmu 🤍</strong>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Dibuat khusus untuk ulang tahun Adee • 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
